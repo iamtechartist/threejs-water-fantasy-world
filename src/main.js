@@ -115,7 +115,7 @@ async function start() {
     lagoon: { label: 'Lagoon window', eye: [0.6, 2.42, -0.75], yaw: 74, pitch: -3, fov: 62, yawRange: [-70, 70], pitchRange: [-30, 30], hint: 'Drag to look across the lagoon' },
     front: { label: 'Driver', eye: [-0.44, 2.5, -4.75], yaw: 4, pitch: -4, fov: 62, yawRange: [-80, 80], pitchRange: [-30, 30], hint: 'Drag to look around from the front' },
   };
-  const sub = { follow: ANGLES[Q.get('angle')] ? Q.get('angle') : 'left', inside: SEATS[Q.get('seat')] ? Q.get('seat') : 'aisle' };
+  const sub = { follow: ANGLES[Q.get('angle')] ? Q.get('angle') : 'tour', inside: SEATS[Q.get('seat')] ? Q.get('seat') : 'aisle' };
   // the view as it stands: a seat's own settings laid over the riding view's
   const spec = (name = cur.name) => (name === 'inside' ? { ...VIEWS.inside, ...SEATS[sub.inside] } : VIEWS[name]);
   // One picture melts into the next: the frame on screen is kept on a sheet over the canvas and fades away over the new view
@@ -275,7 +275,7 @@ async function start() {
     if (names.includes('surface')) { sea.surface.visible = false; hide.splice(hide.indexOf(sea.surface), 1); } if (names.includes('floor')) { sea.floor.visible = false; hide.splice(hide.indexOf(sea.floor), 1); }
     if (names.includes('sky')) { sky.dome.visible = false; hide.splice(hide.indexOf(sky.dome), 1); } if (names.includes('passes')) sea.update.skip = true; if (names.includes('bloom')) post.bloom = false; }
   if (Q.has('noglow')) { sea.shared.uWakeGlow.value = 0; spray.material.uniforms.uGlowOn.value = 0; }
-  apply(VIEWS[Q.get('view')] ? Q.get('view') : 'halt');
+  apply(VIEWS[Q.get('view')] ? Q.get('view') : 'follow');   // the page opens on the Tour
 
   function frame(ts) {
     if (sizeDue) applySize();

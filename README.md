@@ -4,7 +4,7 @@ An open source three.js demo of real-time water in WebGL, with reflections, caus
 
 ## [See it live in your browser →](https://iamtechartist.com/threejs-water-fantasy-world/)
 
-Nothing to install. Open the link, press Enter, and pick a view.
+Nothing to install. Open the link and press Enter. It opens on a tour that follows the tram round the line; pick another view at any time.
 
 [![A cream and green tram crossing a shallow glowing sea at dusk, with a ringed planet and jellyfish of light in the sky. Click to see it live.](docs/preview.jpg)](https://iamtechartist.com/threejs-water-fantasy-world/)
 
@@ -43,7 +43,7 @@ Controls:
 
 - Drag to look around, scroll or pinch to zoom.
 - `1` to `5`: Halt, Ride inside, Follow, Viaduct, Lighthouse.
-- Ride inside has four seats. Follow has five fixed cameras and a Tour that picks its own shots.
+- Ride inside has four seats. Follow has five fixed cameras and the Tour, which picks its own shots. The page opens on the Tour.
 
 ## Rebuilding the tram
 
