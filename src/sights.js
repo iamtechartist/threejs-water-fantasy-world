@@ -237,7 +237,7 @@ export async function makeSights({ scene, sea, lights }) {
     geo.userData.pad = Math.max(geo.userData.pad, 14 / Math.max(matrix.getMaxScaleOnAxis(), 1e-3)); geo.boundingSphere.radius = geo.userData.r0 + geo.userData.pad; m.matrixWorld.copy(matrix);
     group.add(m); lods.make(m, group, 7 * geo.userData.r0 * matrix.getMaxScaleOnAxis()); return m; };
   await lods.ready;
-  const [gate, island] = await Promise.all(['gate', 'island'].map((n) => loadProp(n).catch((e) => { console.warn(n, e); return null; })));
+  const [gate, island] = await Promise.all(['moon-gate', 'island'].map((n) => loadProp(n).catch((e) => { console.warn(n, e); return null; })));
   const T = {};
 
   // ----- the moon gates: each stands across the line, the rails running through its ring -----
