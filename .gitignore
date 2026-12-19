@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.claude/
+.DS_Store
+*.mp4
+*.mov
+*.webm
+NOTES.md
+# the demo film and the checks run on a private capture rig on the author's machine
+tools/
+demo/
+# working pictures, raw exports and Blender's leftovers
+review/
+shots/
+concept/
+art/concept/
+art/raw/
+art/node_modules/
+art/__pycache__/
+art/*.blend
+art/*.blend1
+public/models/world_raw.glb
+public/models/world_lm.png

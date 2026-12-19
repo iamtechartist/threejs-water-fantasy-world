@@ -1,0 +1,55 @@
+{
+  "_note": "Every position in metres. x = east, z = south (toward the opening camera), y = up, water surface at y = 0. Read by the page (src/world.js) and matched by the tram built in Blender (art/tram.py).",
+  "key": { "az": 30, "el": 40 },
+  "planet": { "az": 20, "el": 10.5, "radius": 14.5, "ringTilt": 22, "ringOpen": 0.16, "gain": 0.46 },
+  "sunset": { "az": -9 },
+  "loop": { "cx": 120, "R": 120, "half": 110 },
+  "viaduct": { "H": 8.5, "u0": -0.1061, "u1": 0.3979, "span": 11.0, "pier": 1.7, "width": 4.4 },
+  "bed": 0.34,
+  "bay": { "x": 122, "z": -216, "rx": 150, "rz": 86, "depth": 10.5 },
+  "stations": [
+    { "name": "Lantern Halt", "s": 110, "len": 26 },
+    { "name": "Lighthouse Halt", "s": 706.99, "len": 26 }
+  ],
+  "islets": [
+    { "name": "lantern", "x": 50, "z": -36, "R": 7.5, "turn": -92, "walkEnd": 0.9, "stop": 0.64 },
+    { "name": "lighthouse", "x": 186, "z": 38, "R": 8.5, "turn": 101, "walkEnd": 0.9, "stop": 0.76, "gain": 0.72 }
+  ],
+  "spaceJellies": [
+    { "az": -26, "el": 16, "dist": 2600, "size": 175, "pair": 0, "seed": 0.13, "lean": 0, "roll": -35 },
+    { "az": 4, "el": 19.5, "dist": 2800, "size": 105, "pair": 4, "seed": 0.81, "lean": 0, "roll": -38 },
+    { "az": 62, "el": 21, "dist": 2900, "size": 150, "pair": 2, "seed": 0.29, "lean": 0, "roll": 28 },
+    { "az": 168, "el": 19, "dist": 2800, "size": 170, "pair": 3, "seed": 0.63, "lean": 0, "roll": 30 },
+    { "az": -112, "el": 23, "dist": 2900, "size": 140, "pair": 5, "seed": 0.91, "lean": 0, "roll": -25 },
+    { "az": 104, "el": 17, "dist": 2800, "size": 135, "pair": 1, "seed": 0.37, "lean": 0, "roll": 24 },
+    { "az": -150, "el": 18, "dist": 2800, "size": 150, "pair": 0, "seed": 0.05, "lean": 0, "roll": 34 }
+  ],
+  "views": {
+    "halt": { "pos": [2.25, 1.35, 21.5], "yaw": -1, "pitch": 4.2, "fov": 50, "yawRange": [-80, 80], "pitchRange": [-14, 38] },
+    "viaduct": { "pos": [118, 3.2, -138], "yaw": 2, "pitch": 3, "fov": 52, "yawRange": [-100, 100], "pitchRange": [-30, 40] },
+    "lighthouse": { "pos": [212, 1.6, 66], "yaw": -28, "pitch": 5, "fov": 50, "yawRange": [-100, 100], "pitchRange": [-12, 40] },
+    "follow": { "yaw": 327, "pitch": 7, "dist": 18.5, "fov": 46 },
+    "inside": { "yaw": 0, "pitch": -5, "fov": 66, "pitchRange": [-32, 32] }
+  },
+  "map": { "x": 120, "z": 0, "size": 1024, "n": 1024 },
+  "gate": { "width": 18.0, "sink": 1.9, "lamp": [8.35, 6.9], "rune": [5.9, 6.3, 12.0], "cool": [0.1, 0.3, 0.35, 0.65], "emit": 3.0, "wake": 2.2 },
+  "gates": [
+    { "s": 172 },
+    { "s": 645 },
+    { "s": 1006 }
+  ],
+  "islands": [
+    { "name": "west", "x": 21, "z": -251, "y": 9, "size": 26, "turn": 65, "fall": 145, "half": 0.8 },
+    { "name": "east", "x": 220, "z": -262, "y": 13, "size": 34, "turn": -63, "fall": 213.4, "half": 1.0 },
+    { "name": "south", "x": 251, "z": 218, "y": 8, "size": 22, "turn": -100, "fall": 309.6, "half": 0.7 }
+  ],
+  "city": {
+    "heart": [118, -196],
+    "clear": 4.9,
+    "minDepth": 7,
+    "emit": 13, "glow": 1.0,
+    "blocks": [[118, -196, 30, 9], [70, -188, 16, 5], [166, -188, 16, 5], [120, -262, 22, 6], [70, -250, 14, 4], [172, -250, 14, 4]],
+    "colonnades": [[100, -178, 30, 7, 3.2, 5], [136, -178, -30, 7, 3.2, 5], [118, -172, 0, 6, 3.4, 4.5]],
+    "arches": [[118, -166, 0, 7, 6.5], [92, -204, 70, 6.5, 6], [146, -204, -70, 6.5, 6]]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "sea-line-art",
+  "private": true,
+  "type": "module",
+  "description": "Packs the tram that art/tram.py exports. Not needed to run the page.",
+  "dependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "meshoptimizer": "1.3.0"
+  }
+}
